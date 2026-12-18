@@ -18,18 +18,23 @@ redirect_from:
 <span class='anchor' id='about-me'></span>
 
 # Biography
-Hi, there! I am a Senior Researcher at AudioLab Hong Kong, Huawei Leibniz Research Center. My current research focuses on building next-generation full-duplex speech language models and speech synthesis systems. I received the Ph.D. degree from the Chinese University of Hong Kong (CUHK) under the supervision of <a href='https://www1.se.cuhk.edu.hk/~xyliu/'>Prof. Xunying Liu</a>. My broader research interests include speech language modeling, automatic speech recognition, and speech synthesis.
-
+Hi there! I’m an algorithm researcher at Tencent Hunyuan, where my current research focuses on real-time, full-duplex interaction systems. I received Ph.D. from The Chinese University of Hong Kong (CUHK) under the supervision of <a href='https://www1.se.cuhk.edu.hk/~xyliu/'>Prof. Xunying Liu</a>. My broader research interests include speech language modeling, automatic speech recognition, and audio generation.
 
 # Selected Publications/Preprints
 A full list of publications can be found at <a href='https://scholar.google.com/citations?user=d6Hf8gsAAAAJ&hl=en'>Google Scholar</a> or <a href='https://jjdean321.github.io/pub/'>here</a>. * indicates equal contributions. + indicates corresponding author.
+
+- Tao Zhong, **<u>Jiajun Deng</u>**<sup>+</sup>, Nikita Kuzmin, Yinke Zhu, Tianxiang Cao, Tristan Tsoi, Zhili Tan, Simon Lui, Xunying Liu<sup>+</sup>. IRAF: Interference-Resilient Adaptive Fusion for Noise-Robust End-to-End Full-Duplex Spoken Dialogue Systems, Preprint 2026
 
 - Nikita Kuzmin, Tao Zhong, **<u>Jiajun Deng</u>**<sup>+</sup>, Yingke Zhu, Tristan Tsoi, Tianxiang Cao, Simon Lui, Kong Aik Lee, Eng Siong Chng. Privacy-Preserving End-to-End Full-Duplex Speech Dialogue Models, ISCA INTERSPEECH 2026, Sydney, Australia
 
 - Tristan Tsoi, **<u>Jiajun Deng</u>**<sup>+</sup>, Yingke Zhu, Huu Quyen Dang, Tianxiang Cao, Nikita Kuzmin, Tao Zhong, Simon Lui. Next-Turn: Duration-Aware Streaming Endpoint Detection via Time-to-Next-Speech-Onset Prediction, ISCA INTERSPEECH 2026, Sydney, Australia
 
 - **<u>Jiajun Deng</u>**, Guinan Li, Chunyat Wu, Tristan Tsoi, Huimeng Wang, Tao Zhong, Zhaoqing Li, Chengxi Deng, Youjun Chen, Shujie Hu, Xunying Liu, Simon Lui. Three Seconds is Sufficient: A Multi-Pronged Framework for Model-based Speaker Adaptation in ASR under Data-scarce Conditions, IEEE ICASSP 2026, Barcelona, Spain
-  
+
+- Chun Yat Wu\*, **<u>Jiajun Deng</u>**\*, Guinan Li, Qiuqiang Kong, Simon Lui, CLEAR: Continuous Latent Autoregressive Modeling for High-quality and Low-latency Speech Synthesis, Preprint 2025.
+
+- Tristan Tsoi\*, **<u>Jiajun Deng</u>**\*, Yaolong Ju, Benno Weck, Holger Kirchhoff, Simon Lui, CrossMuSim: A Cross-Modal Framework for Music Similarity Retrieval with LLM-Powered Text Description Sourcing and Mining, IEEE ICME 2025, Nantes, France
+
 - **<u>Jiajun Deng</u>**, Yaolong Ju, Jing Yang, Simon Lui, Xunying Liu, Efficient Adapter Tuning for Joint Singing Voice Beat and Downbeat Tracking with SSL Features, ISMIR 2024, San Francisco, USA
 
 - **<u>Jiajun Deng</u>**, Xurong Xie, Guinan Li, Mingyu Cui, Mengzhe Geng, Zengrui Jin, Tianzi Wang, Shujie Hu, Zhaoqing Li, Xunying Liu, Towards High-performance and Low-latency Feature-based Speaker Adaptation of Conformer Speech Recognition Systems, IEEE ICASSP 2024, Seoul, Korea
@@ -46,8 +51,6 @@ A full list of publications can be found at <a href='https://scholar.google.com/
 
 - **<u>Jiajun Deng</u>**, Xianqing Jin, Xiaoting Ma, Meiyu Jin, Chen Gong and Zhengyuan Xu, Graph-Based Scheduling for Cooperative Transmission in Indoor VLC Systems, IEEE International Conference on Communications (ICC 2019)
 
-- Tristan Tsoi\*, **<u>Jiajun Deng</u>**\*, Yaolong Ju, Benno Weck, Holger Kirchhoff, Simon Lui, CrossMuSim: A Cross-Modal Framework for Music Similarity Retrieval with LLM-Powered Text Description Sourcing and Mining, IEEE ICME 2025, Nantes, France
-
 - Chunyat Wu, **<u>Jiajun Deng</u>**, Zhengxi Liu, Zheqi Dai, Haolin He, Qiuqiang Kong, ARCHI-TTS: A flow-matching-based Text-to-Speech Model with Self-supervised Semantic Aligner and Accelerated Inference, IEEE ICASSP 2026, Barcelona, Spain
 
 - Guinan Li, **<u>Jiajun Deng</u>**, Youjun Chen, Mengzhe Geng, Shujie Hu, Zhe Li, Zengrui Jin, Tianzi Wang, Xurong Xie, Helen Meng, Xunying Liu, Joint Speaker Features Learning for Audio-visual Multichannel Speech Separation and Recognition, ISCA Interspeech 2024, Kos, Greece
@@ -60,10 +63,12 @@ A full list of publications can be found at <a href='https://scholar.google.com/
 
 - Tianzi Wang, **<u>Jiajun Deng</u>**, Mengzhe Geng, Zi Ye, Shoukang Hu, Yi Wang, Mingyu Cui, Zengrui Jin, Xunying Liu and Helen Meng, Conformer Based Elderly Speech Recognition System for Alzheimer's Disease Detection, ISCA INTERSPEECH 2022, Incheon, Korea 
 
-Preprints
-- Tao Zhong, **<u>Jiajun Deng</u>**<sup>+</sup>, Nikita Kuzmin, Yinke Zhu, Tianxiang Cao, Tristan Tsoi, Zhili Tan, Simon Lui, Xunying Liu<sup>+</sup>. IRAF: Interference-Resilient Adaptive Fusion for Noise-Robust End-to-End Full-Duplex Spoken Dialogue Systems, Preprint 2026
+# Work Experience
+- *2026.09 - Present*, Algorithm Researcher, Tencent Hunyuan 
+Research focus: real-time, full-duplex interaction systems.
 
-- Chun Yat Wu\*, **<u>Jiajun Deng</u>**\*, Guinan Li, Qiuqiang Kong, Simon Lui, CLEAR: Continuous Latent Autoregressive Modeling for High-quality and Low-latency Speech Synthesis, Preprint 2025.
+- *2024.08 - 2026.09*, Senior Researcher, Huawei Leibniz Research Center 
+Research focus: full-duplex speech systems, audio understanding and streaming speech synthesis.
 
 # Educations
 - *2020.08 - 2024.07*, Ph.D., The Chinese University of Hong Kong                                                                            
