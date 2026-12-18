@@ -64,7 +64,7 @@ A full list of publications can be found at <a href='https://scholar.google.com/
 - Tianzi Wang, **<u>Jiajun Deng</u>**, Mengzhe Geng, Zi Ye, Shoukang Hu, Yi Wang, Mingyu Cui, Zengrui Jin, Xunying Liu and Helen Meng, Conformer Based Elderly Speech Recognition System for Alzheimer's Disease Detection, ISCA INTERSPEECH 2022, Incheon, Korea 
 
 # Work Experience
-- *2026.09 - Present*, Algorithm Researcher, Tencent Hunyuan 
+- *2026.09 - Present*, Algorithm Researcher, Tencent Hunyuan                                 
 Research focus: real-time, full-duplex interaction systems.
 
 - *2024.08 - 2026.09*, Senior Researcher, Huawei Leibniz Research Center 
