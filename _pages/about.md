@@ -18,7 +18,7 @@ redirect_from:
 <span class='anchor' id='about-me'></span>
 
 # Biography
-Hi there! I’m an algorithm researcher at Tencent Hunyuan, where my current research focuses on real-time, full-duplex interaction systems. I received Ph.D. from The Chinese University of Hong Kong (CUHK) under the supervision of <a href='https://www1.se.cuhk.edu.hk/~xyliu/'>Prof. Xunying Liu</a>. My broader research interests include speech language modeling, automatic speech recognition, and audio generation.
+Hi there! I’m an algorithm researcher at Tencent Hunyuan, where my current research focuses on real-time, full-duplex interaction systems. I received Ph.D. degree from The Chinese University of Hong Kong (CUHK) under the supervision of <a href='https://www1.se.cuhk.edu.hk/~xyliu/'>Prof. Xunying Liu</a>. My broader research interests include speech language modeling, automatic speech recognition, and audio generation.
 
 # Selected Publications/Preprints
 A full list of publications can be found at <a href='https://scholar.google.com/citations?user=d6Hf8gsAAAAJ&hl=en'>Google Scholar</a> or <a href='https://jjdean321.github.io/pub/'>here</a>. * indicates equal contributions. + indicates corresponding author.
