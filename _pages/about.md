@@ -67,7 +67,7 @@ A full list of publications can be found at <a href='https://scholar.google.com/
 - *2026.09 - Present*, Algorithm Researcher, Tencent Hunyuan                                 
 Research focus: real-time, full-duplex interaction systems.
 
-- *2024.08 - 2026.09*, Senior Researcher, Huawei Leibniz Research Center                              
+- *2024.08 - 2026.09*, Senior Researcher, Huawei Leibniz Research Center (HongKong)                               
 Research focus: full-duplex speech systems, audio understanding and streaming speech synthesis.
 
 # Educations
